@@ -64816,14 +64816,6 @@
 "device-types/Uniview/uho-p1g-m3f4d-u.yaml"
 ],
 [
-"uniview-uho-p2g-m3f4d-u",
-"device-types/Uniview/uho-p2g-m3f4d-u.yaml"
-],
-[
-"uniview-uho-p2g-m3f4dh-u",
-"device-types/Uniview/uho-p2g-m3f4dh-u.yaml"
-],
-[
 "uniview-uho-p2s-m33f34-u",
 "device-types/Uniview/uho-p2s-m33f34-u.yaml"
 ],
