@@ -68548,10 +68548,6 @@
 "device-types/Vivotek/ip8160.yaml"
 ],
 [
-"vivotek-ip8160-w",
-"device-types/Vivotek/ip8160-w.yaml"
-],
-[
 "vivotek-ip8161",
 "device-types/Vivotek/ip8161.yaml"
 ],
